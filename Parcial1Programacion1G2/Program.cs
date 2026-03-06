@@ -37,33 +37,37 @@ namespace Parcial1Programacion1G2
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("====================================");
-            Console.WriteLine("   SISTEMA DE VEHICULOS - PARCIAL   ");
-            Console.WriteLine("====================================");
-            Console.WriteLine();
+                Console.WriteLine("====================================");
+                Console.WriteLine("   SISTEMA DE VEHICULOS - PARCIAL   ");
+                Console.WriteLine("====================================");
+                Console.WriteLine();
 
-            // TODO: Crear una lista de tipo Vehiculo
-            // Ejemplo: List<Vehiculo> vehiculos = new List<Vehiculo>();
+                // TODO: Crear una lista de tipo Vehiculo
+                List<Vehiculo> vehiculos = new List<Vehiculo>();
 
-
-            // TODO: Crear al menos DOS objetos de clases hijas
-            // Ejemplo: Carro, Moto
-
+                // TODO: Crear al menos DOS objetos de clases hijas
+                Carro miCarro = new Carro("Ford", "Mustang", 2021, 2);
+            Moto miMoto = new Moto("Kawasaki", "Ninja", 2024, 400);
 
             // TODO: Agregar los objetos a la lista
+            vehiculos.Add(miCarro);
+                vehiculos.Add(miMoto);
 
+                // TODO: Recorrer la lista usando foreach
+                foreach (Vehiculo vehiculo in vehiculos)
+                {
+                    // TODO: Llamar a los métodos
+                    vehiculo.MostrarInformacion();
+                    vehiculo.Encender();
 
-            // TODO: Recorrer la lista usando foreach
+                    // Un separador para que se vea ordenado en la consola
+                    Console.WriteLine("----------------------------------");
+                }
 
-
-            // TODO: Llamar a los métodos
-            // MostrarInformacion()
-            // Encender()
-
-
-            Console.WriteLine();
-            Console.WriteLine("Programa finalizado.");
-            Console.ReadKey();
+                Console.WriteLine();
+                Console.WriteLine("Programa finalizado.");
+                Console.ReadKey();
+        
         }
     }
 }
